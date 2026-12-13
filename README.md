@@ -1,4 +1,6 @@
-# editor: a director-led AI video editing skill for Claude Code
+# Hollywood Editor by Avish
+
+A director-led AI video editing skill (`editor`) for Claude Code.
 
 `editor` is a [Claude Code skill](https://docs.claude.com/en/docs/claude-code/skills) that turns Claude into the hands of a video editor while you stay the director. It learns a visual style from your reference videos, plans the edit with you, builds it in code (HyperFrames or Remotion plus ffmpeg), checks every frame, and saves each correction you make so the next edit is better.
 
@@ -68,9 +70,9 @@ On Intel Macs or Linux, swap mlx_whisper for [openai-whisper](https://github.com
 ## Install
 
 ```bash
-git clone https://github.com/<you>/<this-repo>.git
+git clone https://github.com/hb1217/Hollywood-editor-by-avish.git
 mkdir -p ~/.claude/skills
-cp -R <this-repo>/editor ~/.claude/skills/editor
+cp -R Hollywood-editor-by-avish/editor ~/.claude/skills/editor
 chmod +x ~/.claude/skills/editor/scripts/*.sh
 ```
 
